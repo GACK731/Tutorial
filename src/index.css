@@ -1,0 +1,48 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  background-color: rgb(127, 125, 236);
+  
+}
+
+.image{
+  width: 600px;
+  height:auto ;
+  border-radius: 20px;
+  margin: 20px;
+
+}
+
+.title{
+  font-weight: bold;
+  font-size: 30px;
+  margin-top: 0%;
+  margin-bottom: 0%;
+  text-align: left;
+}
+
+.sub{
+  margin-top: 0%;
+  margin-bottom: 30px;
+}
+
+p{
+  margin: 20px;
+}
+
+.container{
+  background-color: rgb(255, 255, 255);
+  width: fit-content;
+  margin: auto;
+  padding: 10px;
+  border-radius: 20px;
+  margin-top: 7%;
+}
+
+button{
+  border-radius: 5px;
+  width: 80px;
+  border: none;
+  height: 20px;
+}
